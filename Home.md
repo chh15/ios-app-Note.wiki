@@ -9,3 +9,13 @@ Welcome to the ios-app-notepad wiki!
 **简洁** 界面简洁
 ## 原型设计
 使用墨刀设计
+**主界面**
+![image1](https://github.com/chh15/ios-app-Note/blob/master/1.png)
+**删除功能界面**
+![image2](https://github.com/chh15/ios-app-Note/blob/master/2.PNG)
+![image3](https://github.com/chh15/ios-app-Note/blob/master/3.PNG)
+**记事界面**
+![image4](https://github.com/chh15/ios-app-Note/blob/master/7.PNG)
+**闹钟设置**
+![image5](https://github.com/chh15/ios-app-Note/blob/master/8.PNG)
+![image6](https://github.com/chh15/ios-app-Note/blob/master/9.PNG)
